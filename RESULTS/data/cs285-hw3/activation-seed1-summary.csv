@@ -1,0 +1,5 @@
+algo,env,n_seeds,max_step,final_mean,final_std,ci95_low,ci95_high,ref_mean,ref_std,per_seed
+sac_cleanrl,HalfCheetah-v4,1,999999,11537.396547999999,,,,9634.89,1423.73,"{""1"": 11537.4}"
+sac_cleanrl_tanh,HalfCheetah-v4,1,999999,7451.63099,,,,9634.89,1423.73,"{""1"": 7451.6}"
+sac_cleanrl,Hopper-v4,1,999893,3133.9848705084746,,,,2310.46,342.82,"{""1"": 3134.0}"
+sac_cleanrl_tanh,Hopper-v4,1,999901,1735.7886415420562,,,,2310.46,342.82,"{""1"": 1735.8}"
